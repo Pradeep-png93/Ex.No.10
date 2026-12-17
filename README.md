@@ -1,4 +1,4 @@
-# EX.NO.10 – CONTENT CREATION USING PROMPT PATTERNS
+# EX.NO.10 – Capstone Mini Project – Prompt Engineering for Real-world Engineering Application
 
 ## Date: 09/12/2026
 ## Name: Pradeep N
